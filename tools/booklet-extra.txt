@@ -93,7 +93,7 @@
 اكتب جملة تفيد التمني، وجملة تفيد الترجي. || التمني: ليت الشبابَ يعود. الترجي: لعلّ الفرجَ قريبٌ.
 استخرج أركان التشبيه: العلمُ كالنورِ في الهداية. || المشبه: العلم. المشبه به: النور. الأداة: الكاف. وجه الشبه: الهداية.
 كوّن تشبيهًا تامًا طرفه الأول (الأم). || مثال: الأمُّ كالشمسِ في العطاء.
-أي الجملتين تشبيه تام؟ (أ) الجندي كالأسد في الشجاعة. (ب) الجندي أسد. || (أ)، لأن أركانه الأربعة مذكورة.
+أي الجمل تشبيه تام؟ (أ) الجندي كالأسد في الشجاعة. (ب) الجندي أسد. (ج) الجندي كالأسد. (د) الجندي أسد في الشجاعة. || (أ)، لأن أركانه الأربعة مذكورة.
 هات جمع كلمة (مَكرُمة)، وضد كلمة (عِزّة). || الجمع: مكارم. الضد: ذِلّة.
 هات مفرد: وصايا، أبناء، فيافٍ. || وصية، ابن، فيفاء (الصحراء الواسعة)
 أكمل بتصريف مناسب من كلمة (حكم): اشتهر لقمان بـ______. || الحكمة
@@ -171,7 +171,7 @@
 اشرح الاستعارة: شكت الأرضُ من قلة المطر. || شبّه الأرض بإنسان يشكو، وحذف المشبه به (الإنسان) وأبقى صفة منه (شكت): استعارة مكنية.
 حوّل التشبيه إلى استعارة مكنية: الجندي كالأسد في المعركة. || زأر الجنديُّ في المعركة.
 حوّل التشبيه إلى استعارة مكنية: أبي كالمصباح ينير طريقنا. || أنار أبي طريقنا بنصحه.
-أي الجملتين استعارة مكنية؟ (أ) حب الوطن نهر لا ينضب. (ب) تاريخ الكويت يروي كفاح الأجداد. || (ب)، أما (أ) فتشبيه بليغ لأن المشبه والمشبه به مذكوران.
+أي الجمل استعارة مكنية؟ (أ) حب الوطن نهر لا ينضب. (ب) تاريخ الكويت يروي كفاح الأجداد. (ج) العلم نور. (د) أخي كالأسد في الشجاعة. || (ب)، لأنه شبّه التاريخ بإنسان يروي وحذف المشبه به. والباقي تشبيه لأن المشبه والمشبه به مذكوران.
 كوّن استعارة مكنية من إنشائك عن الليل. || مثال: أرخى الليلُ ستائره على المدينة.
 ابنِ الفعل للمجهول: يسمع، يقول، يشاهد، يعيد. || يُسمَع، يُقال، يُشاهَد، يُعاد
 ابنِ للمجهول وغيّر ما يلزم: مسح الرجلُ رأسَ اليتيم. || مُسِحَ رأسُ اليتيم.
@@ -206,48 +206,48 @@
 اكتب بخط الرقعة: وما نيل المطالب بالتمني. || صحّح لنفسك من نماذج الخط في الكتاب: الحروف على السطر، والمسافات منتظمة.
 @6english
 The little cat (sleep) on the sofa at the moment. (Correct the verb) || The little cat is sleeping on the sofa at the moment.
-Sara was cooking dinner ______ her mother called. (when / while / who) || when
-My father ______ his e-mails in the early morning. (check / checks / checking) || checks
+Sara was cooking dinner ______ her mother called. (when / while / who / which) || when
+My father ______ his e-mails in the early morning. (check / checks / checking / are checking) || checks
 If Ahmed studies hard, he (pass) his exams. (Correct the verb) || If Ahmed studies hard, he will pass his exams.
-They like ______ football in the evening. (play / playing / played) || playing
+They like ______ football in the evening. (play / playing / played / plays) || playing
 We (plant) trees in the garden right now to help the environment. (Correct the verb) || We are planting trees in the garden right now to help the environment.
 While she (watch) her favourite show, her friend called her. (Correct the verb) || While she was watching her favourite show, her friend called her.
 My brother likes playing video games at the weekend. (Make negative) || My brother doesn't like playing video games at the weekend.
-The boy ______ is wearing a blue shirt is my cousin. (who / which / where) || who
+The boy ______ is wearing a blue shirt is my cousin. (who / which / where / whose) || who
 Laila (draw) a picture when the lights suddenly went out. (Correct the verb) || Laila was drawing a picture when the lights suddenly went out.
-My uncle is a famous ______: he sells and buys goods in the market. (merchant / tourist / firefighter) || merchant
-Sara ______ to school by bus every day. (goes / go / going) || goes
+My uncle is a famous ______: he sells and buys goods in the market. (merchant / tourist / firefighter / doctor) || merchant
+Sara ______ to school by bus every day. (goes / go / going / are going) || goes
 My brother (not like) spicy food. (Correct the verb) || My brother doesn't like spicy food.
-What time ______ your father come home? (does / do / is) || does
+What time ______ your father come home? (does / do / is / are) || does
 We always (visit) our grandparents on Friday. (Correct the verb) || We always visit our grandparents on Friday.
-Ali enjoys ______ stories about space. (reading / read / reads) || reading
-Do you prefer ______ or running? (swimming / swim / swims) || swimming
+Ali enjoys ______ stories about space. (reading / read / reads / is reading) || reading
+Do you prefer ______ or running? (swimming / swim / swims / swam) || swimming
 My mother reads books every evening. (Ask a question with: What) || What does your mother read every evening?
-If it rains tomorrow, we ______ at home. (will stay / stayed / stays) || will stay
-If you ______ your room, your mother will be happy. (clean / will clean / cleaned) || clean
+If it rains tomorrow, we ______ at home. (will stay / stayed / stays / staying) || will stay
+If you ______ your room, your mother will be happy. (clean / will clean / cleaned / cleaning) || clean
 If they don't hurry, they (miss) the bus. (Correct the verb) || If they don't hurry, they will miss the bus.
-If we recycle paper, we ______ trees. (will save / saved / saving) || will save
-Listen! The birds ______. (are singing / sing / sang) || are singing
+If we recycle paper, we ______ trees. (will save / saved / saving / saves) || will save
+Listen! The birds ______. (are singing / sing / sang / is singing) || are singing
 Look! The boys (play) in the park. (Correct the verb) || Look! The boys are playing in the park.
 We are doing our homework now. (Make negative) || We aren't doing our homework now.
 Fahad is washing the car now. (Ask a question with: What) || What is Fahad doing now?
-Are you ______ TV at the moment? (watching / watch / watched) || watching
-I think people ______ on the moon one day. (will live / lived / living) || will live
+Are you ______ TV at the moment? (watching / watch / watched / watches) || watching
+I think people ______ on the moon one day. (will live / lived / living / lives) || will live
 My friend will travel to Oman next week. (Make negative) || My friend won't travel to Oman next week.
 They will visit the museum tomorrow. (Ask a question with: When) || When will they visit the museum?
 In the future, robots (do) many jobs. (Correct the verb) || In the future, robots will do many jobs.
-This is the book ______ I bought yesterday. (which / who / where) || which
-That is the school ______ my sister studies. (where / who / which) || where
-The doctor ______ helped my father is very kind. (who / which / where) || who
-A baker is a person ______ makes bread. (who / which / where) || who
+This is the book ______ I bought yesterday. (which / who / where / whose) || which
+That is the school ______ my sister studies. (where / who / which / whose) || where
+The doctor ______ helped my father is very kind. (who / which / where / whose) || who
+A baker is a person ______ makes bread. (who / which / where / whose) || who
 This is the park. We play football in it. (Join using: where) || This is the park where we play football.
 I have a watch. The watch was made in Japan. (Join using: which) || I have a watch which was made in Japan.
-I ______ TV when my father came home. (was watching / am watching / watch) || was watching
-They ______ football when it started to rain. (were playing / was playing / play) || were playing
+I ______ TV when my father came home. (was watching / am watching / watch / watches) || was watching
+They ______ football when it started to rain. (were playing / was playing / play / plays) || were playing
 While we (eat) dinner, the lights went out. (Correct the verb) || While we were eating dinner, the lights went out.
-What ______ you doing at eight o'clock last night? (were / was / are) || were
+What ______ you doing at eight o'clock last night? (were / was / are / did) || were
 Noura was reading a story when I called her. (Make negative) || Noura wasn't reading a story when I called her.
-The baby was sleeping ______ the phone rang. (when / while / who) || when
+The baby was sleeping ______ the phone rang. (when / while / who / which) || when
 Correct the mistake: She don't play tennis. || She doesn't play tennis.
 Correct the mistake: They is studying now. || They are studying now.
 Reorder: is – cooking – My mother – now – lunch || My mother is cooking lunch now.
@@ -259,50 +259,50 @@ Read: "Robots can clean floors and carry heavy boxes. They help people save time
 Write a paragraph (not less than 6 sentences) about your favourite hobby. || Check yourself: a clear topic sentence, 6 sentences or more, correct tenses, capital letters and full stops.
 Write a paragraph (not less than 6 sentences) about life in the future. Use: will. || Check yourself: 6 sentences or more, use "will" for the future, correct spelling and punctuation.
 @7english
-It is a rule that a driver must ______ at the red light. (stop / stops / stopped) || stop
+It is a rule that a driver must ______ at the red light. (stop / stops / stopped / stopping) || stop
 My uncle (leave) for London on a business trip next Thursday. (Correct the verb) || My uncle is leaving for London on a business trip next Thursday. (Also: will leave)
-We need to buy ______ fruits and vegetables from the supermarket. (some / any / much) || some
+We need to buy ______ fruits and vegetables from the supermarket. (some / any / much / a) || some
 Children watch cartoons every day. (Change into passive) || Cartoons are watched by children every day.
-Delicious meals ______ by the cook every day. (are made / is made / makes) || are made
-We do not have ______ bananas in the fridge. (any / some / much) || any
+Delicious meals ______ by the cook every day. (are made / is made / makes / making) || are made
+We do not have ______ bananas in the fridge. (any / some / much / a) || any
 My parents (visit) my grandfather's house tomorrow. (Correct the verb) || My parents are visiting my grandfather's house tomorrow. (Also: will visit)
 We left early. We could catch the bus on time. (Join using: so that) || We left early so that we could catch the bus on time.
-He wants to go to the mechanic ______ he can repair his car. (so that / but / or) || so that
+He wants to go to the mechanic ______ he can repair his car. (so that / but / or / who) || so that
 We have to bring snacks for the gathering. (Make negative) || We don't have to bring snacks for the gathering.
 The boys decorate the house with the Kuwait flag. (Change into passive) || The house is decorated with the Kuwait flag by the boys.
-Be careful! It's raining heavily outside. You should drive ______. (slowly / slow / slower) || slowly
-My brother usually feels ______ before the final exams. (nervous / caring / heavy) || nervous
-My family went to a ______ in the desert and spent the night there. (campsite / kitchen / library) || campsite
-You look tired. You ______ go to bed early. (should / mustn't / can't) || should
-You ______ use your phone while driving. It is dangerous. (mustn't / must / should) || mustn't
-Students ______ wear a uniform at school. It is a rule. (have to / has to / having to) || have to
-My father ______ get up early for work. (has to / have to / having to) || has to
-We don't ______ go to school on Friday. (have to / has to / must) || have to
-You ______ throw litter in public places. (shouldn't / should / must) || shouldn't
+Be careful! It's raining heavily outside. You should drive ______. (slowly / slow / slower / the slowest) || slowly
+My brother usually feels ______ before the final exams. (nervous / caring / heavy / delicious) || nervous
+My family went to a ______ in the desert and spent the night there. (campsite / kitchen / library / classroom) || campsite
+You look tired. You ______ go to bed early. (should / mustn't / can't / shouldn't) || should
+You ______ use your phone while driving. It is dangerous. (mustn't / must / should / have to) || mustn't
+Students ______ wear a uniform at school. It is a rule. (have to / has to / having to / has) || have to
+My father ______ get up early for work. (has to / have to / having to / have) || has to
+We don't ______ go to school on Friday. (have to / has to / must / should) || have to
+You ______ throw litter in public places. (shouldn't / should / must / have to) || shouldn't
 Ahmed has to finish his project today. (Make negative) || Ahmed doesn't have to finish his project today.
 They have to wait in the queue. (Ask a question) || Do they have to wait in the queue?
 We should respect old people. (Change into passive) || Old people should be respected.
 Drivers must wear seat belts. (Change into passive) || Seat belts must be worn by drivers.
-I study hard ______ get high marks. (in order to / so that / because) || in order to
-She went to the library ______ she could borrow a book. (so that / in order to / to) || so that
+I study hard ______ get high marks. (in order to / so that / because / but) || in order to
+She went to the library ______ she could borrow a book. (so that / in order to / to / who) || so that
 Ali exercises every day. He wants to stay healthy. (Join using: in order to) || Ali exercises every day in order to stay healthy.
 Wear a helmet. You can protect your head. (Join using: so that) || Wear a helmet so that you can protect your head.
-Dana took a map ______ find the way. (to / so that / because) || to
+Dana took a map ______ find the way. (to / so that / because / but) || to
 Look! The firefighters (put out) the fire. (Correct the verb) || Look! The firefighters are putting out the fire.
-We ______ to the desert next weekend. The tent is ready. (are going / went / goes) || are going
+We ______ to the desert next weekend. The tent is ready. (are going / went / goes / is going) || are going
 My sister is cooking dinner now. (Make negative) || My sister isn't cooking dinner now.
 They are travelling to Oman tomorrow. (Ask a question with: Where) || Where are they travelling tomorrow?
-At the moment, the children ______ in the garden. (are playing / play / played) || are playing
-There isn't ______ milk in the glass. (any / some / a) || any
-Would you like ______ apple? (an / a / any) || an
-I bought ______ new laptop yesterday. (a / an / any) || a
-Are there ______ oranges in the basket? (any / a / an) || any
-There are ______ chairs in the hall. (some / any / a) || some
-She waited for ______ hour. (an / a / some) || an
+At the moment, the children ______ in the garden. (are playing / play / played / is playing) || are playing
+There isn't ______ milk in the glass. (any / some / a / an) || any
+Would you like ______ apple? (an / a / any / much) || an
+I bought ______ new laptop yesterday. (a / an / any / many) || a
+Are there ______ oranges in the basket? (any / a / an / much) || any
+There are ______ chairs in the hall. (some / any / a / an) || some
+She waited for ______ hour. (an / a / some / many) || an
 Correct the mistake: I don't have some money. || I don't have any money.
 Correct the mistake: My father is a engineer. || My father is an engineer.
-National Day ______ on the 25th of February. (is celebrated / celebrates / are celebrated) || is celebrated
-Traditional songs ______ at the party every year. (are sung / is sung / sing) || are sung
+National Day ______ on the 25th of February. (is celebrated / celebrates / are celebrated / is celebrating) || is celebrated
+Traditional songs ______ at the party every year. (are sung / is sung / sing / singing) || are sung
 People eat special food in Eid. (Change into passive) || Special food is eaten in Eid.
 My mother makes the cake every Friday. (Change into passive) || The cake is made by my mother every Friday.
 The streets are decorated by people. (Change into active) || People decorate the streets.
@@ -310,26 +310,26 @@ English is spoken in many countries. (Make negative) || English isn't spoken in 
 The gifts are wrapped by the children. (Ask a question with: Who) || Who are the gifts wrapped by?
 Reorder: must – the rules – Everyone – follow || Everyone must follow the rules.
 Reorder: is – by – cleaned – The park – volunteers || The park is cleaned by volunteers.
-Read: "Always check your bike before you ride. Wear a helmet and stay on the right side of the road." What is the writer giving us? (safety advice / a story / a recipe) || safety advice
+Read: "Always check your bike before you ride. Wear a helmet and stay on the right side of the road." What is the writer giving us? (safety advice / a story / a recipe / an advertisement) || safety advice
 Read: "On National Day, families gather by the sea. Children carry flags and wear traditional clothes." What do children carry? || They carry flags.
 Write an email of two paragraphs (not less than 8 sentences) to your friend about how to behave in public places. || Check yourself: greeting and ending, two paragraphs, use should / must, correct spelling and punctuation.
 Write a report of two paragraphs (not less than 8 sentences) about how to stay safe on the road. || Check yourself: two paragraphs, a topic sentence in each, linking words, correct spelling and punctuation.
 @8english
-We are in the airport. The plane hasn't landed ______. (yet / already / since) || yet
-When I saw a shark near the boat, I ______ with my father. (was fishing / am fishing / fish) || was fishing
+We are in the airport. The plane hasn't landed ______. (yet / already / since / for) || yet
+When I saw a shark near the boat, I ______ with my father. (was fishing / am fishing / fish / is fishing) || was fishing
 The girl wrapped the gift nicely, ______? (Add a question tag) || didn't she?
 My cousin wrote many short stories. (Change into passive) || Many short stories were written by my cousin.
-We have lived in this country ______ 14 years. (for / since / yet) || for
+We have lived in this country ______ 14 years. (for / since / yet / ever) || for
 While the boy (study), his friend arrived. (Correct the verb) || While the boy was studying, his friend arrived.
 You went to the museum yesterday, ______? (Add a question tag) || didn't you?
-Mount Everest is ______ mountain in the world. (the highest / higher / high) || the highest
+Mount Everest is ______ mountain in the world. (the highest / higher / high / highest) || the highest
 I sent the e-mail last night. (Change into passive) || The e-mail was sent last night.
 They live in a (modern - white - big) house. (Reorder the adjectives) || They live in a big modern white house.
-My grandfather does not work anymore; he is ______ now. (retired / instant / active) || retired
-I ______ this film before. (have seen / saw / see) || have seen
-She has ______ finished her homework. (already / yet / since) || already
-Have you ______ been to Dubai? (ever / never / yet) || ever
-My brother has lived in London ______ 2019. (since / for / yet) || since
+My grandfather does not work anymore; he is ______ now. (retired / instant / active / wooden) || retired
+I ______ this film before. (have seen / see / seen / seeing) || have seen
+She has ______ finished her homework. (already / yet / since / for) || already
+Have you ______ been to Dubai? (ever / yet / since / for) || ever
+My brother has lived in London ______ 2019. (since / for / yet / ever) || since
 They (just – arrive) at the airport. (Correct the verb) || They have just arrived at the airport.
 We have visited the Scientific Centre. (Make negative) || We haven't visited the Scientific Centre.
 Ahmed has bought a new laptop. (Ask a question with: What) || What has Ahmed bought?
@@ -342,25 +342,25 @@ He doesn't like coffee, ______? (Add a question tag) || does he?
 Your father works in a bank, ______? (Add a question tag) || doesn't he?
 It wasn't cold yesterday, ______? (Add a question tag) || was it?
 We should drink more water, ______? (Add a question tag) || shouldn't we?
-My bag is ______ than yours. (heavier / heavy / the heaviest) || heavier
-This car is ______ than the old one. (more expensive / expensive / the most expensive) || more expensive
-Summer is ______ season of the year in Kuwait. (the hottest / hotter / hot) || the hottest
-This is ______ book I have ever read. (the best / better / good) || the best
-Health is ______ than money. (more important / important / the most important) || more important
+My bag is ______ than yours. (heavier / heavy / the heaviest / more heavy) || heavier
+This car is ______ than the old one. (more expensive / expensive / the most expensive / as expensive) || more expensive
+Summer is ______ season of the year in Kuwait. (the hottest / hotter / hot / hottest) || the hottest
+This is ______ book I have ever read. (the best / better / good / best) || the best
+Health is ______ than money. (more important / important / the most important / as important) || more important
 Ali is tall. Omar is taller. (Join using: than) || Omar is taller than Ali.
 Correct the mistake: My house is more bigger than yours. || My house is bigger than yours.
-I am not as ______ as my brother. (tall / taller / tallest) || tall
+I am not as ______ as my brother. (tall / taller / tallest / more tall) || tall
 She bought a (red – beautiful – silk) dress. (Reorder the adjectives) || She bought a beautiful red silk dress.
 He has a (wooden – old – small) box. (Reorder the adjectives) || He has a small old wooden box.
 We saw a (black – huge – African) elephant. (Reorder the adjectives) || We saw a huge black African elephant.
-While my mother was cooking, my father ______ a newspaper. (was reading / is reading / reads) || was reading
+While my mother was cooking, my father ______ a newspaper. (was reading / is reading / reads / were reading) || was reading
 They (drive) home when they saw the accident. (Correct the verb) || They were driving home when they saw the accident.
-What ______ you doing when I called you? (were / was / are) || were
+What ______ you doing when I called you? (were / was / are / did) || were
 I was sleeping when the alarm rang. (Make negative) || I wasn't sleeping when the alarm rang.
 Alexander Fleming discovered penicillin. (Change into passive) || Penicillin was discovered by Alexander Fleming.
 The workers built the bridge in 2015. (Change into passive) || The bridge was built by the workers in 2015.
-The windows ______ yesterday. (were cleaned / was cleaned / cleaned) || were cleaned
-The thief ______ by the police last night. (was caught / were caught / caught) || was caught
+The windows ______ yesterday. (were cleaned / was cleaned / cleaned / are cleaned) || were cleaned
+The thief ______ by the police last night. (was caught / were caught / caught / is caught) || was caught
 The letters were sent by the secretary. (Change into active) || The secretary sent the letters.
 The house was painted last month. (Ask a question with: When) || When was the house painted?
 Reorder: never – I – eaten – have – sushi || I have never eaten sushi.
@@ -369,56 +369,56 @@ Read: "Walking is a cheap and easy sport. It makes your heart strong and helps y
 Write an essay of two paragraphs (not less than 10 sentences) about your dream job. || Check yourself: two paragraphs, reasons and examples, linking words, correct spelling and punctuation.
 Write a report of two paragraphs (not less than 10 sentences) about how to live a healthy life. || Check yourself: two paragraphs, a topic sentence in each, linking words, correct spelling and punctuation.
 @9english
-Winter is the season ______ most Kuwaitis enjoy camping. (when / who / where) || when
-If you buy this watch in a sale, you ______ a 20% discount. (will get / got / would get) || will get
-I went to the supermarket because there was not ______ milk at home. (much / many / few) || much
+Winter is the season ______ most Kuwaitis enjoy camping. (when / who / where / whose) || when
+If you buy this watch in a sale, you ______ a 20% discount. (will get / got / would get / getting) || will get
+I went to the supermarket because there was not ______ milk at home. (much / many / few / a) || much
 The gardener planted flowers in our area. (Make passive) || Flowers were planted in our area by the gardener.
 I feel tired because I (work) hard since morning in the office. (Correct the verb) || I feel tired because I have been working hard since morning in the office.
-If I were you, I ______ hard for the final exams. (would study / will study / study) || would study
-My father bought a book ______ explains the history of Kuwait. (which / who / where) || which
-I will never forget the day ______ my brother got his first award in writing. (when / which / who) || when
+If I were you, I ______ hard for the final exams. (would study / will study / study / studied) || would study
+My father bought a book ______ explains the history of Kuwait. (which / who / where / whose) || which
+I will never forget the day ______ my brother got his first award in writing. (when / which / who / whose) || when
 Engineers build bridges every year. (Change into passive) || Bridges are built by engineers every year.
-______ people attended the meeting because of the rain. (Few / Little / Much) || Few
-If you ______ your password, someone will steal your account. (share / shared / will share) || share
+______ people attended the meeting because of the rain. (Few / Little / Much / A little) || Few
+If you ______ your password, someone will steal your account. (share / shared / will share / sharing) || share
 If she (study) harder, she would get better marks. (Correct the verb) || If she studied harder, she would get better marks.
-If I found a wallet, I ______ it to the police. (would give / will give / gave) || would give
+If I found a wallet, I ______ it to the police. (would give / will give / gave / give) || would give
 If we don't save water, we (face) a big problem. (Correct the verb) || If we don't save water, we will face a big problem.
-What would you do if you ______ a million dinars? (won / win / will win) || won
-If I ______ rich, I would help the poor. (were / am / will be) || were
+What would you do if you ______ a million dinars? (won / win / will win / would win) || won
+If I ______ rich, I would help the poor. (were / am / will be / would be) || were
 Correct the mistake: If he will come early, we will go together. || If he comes early, we will go together.
 Complete: If I had more free time, ______. || Example: I would learn a new language.
-The man ______ car was stolen called the police. (whose / who / which) || whose
-The website ______ I use is very safe. (which / who / where) || which
-This is the restaurant ______ we had dinner last week. (where / which / who) || where
+The man ______ car was stolen called the police. (whose / who / which / where) || whose
+The website ______ I use is very safe. (which / who / where / whose) || which
+This is the restaurant ______ we had dinner last week. (where / which / who / whose) || where
 The scientist won a prize. He invented the machine. (Join using: who) || The scientist who invented the machine won a prize.
 Kuwait City is a place. Many people work there. (Join using: where) || Kuwait City is a place where many people work.
-Smartphones ______ by millions of people every day. (are used / is used / use) || are used
-The new hospital ______ last year. (was opened / were opened / opened) || was opened
+Smartphones ______ by millions of people every day. (are used / is used / use / using) || are used
+The new hospital ______ last year. (was opened / were opened / opening / is opening) || was opened
 AI programs can translate texts. (Change into passive) || Texts can be translated by AI programs.
 The company will launch a new app. (Change into passive) || A new app will be launched by the company.
 Someone has stolen my phone. (Change into passive) || My phone has been stolen.
 The students cleaned the beach last Friday. (Change into passive) || The beach was cleaned by the students last Friday.
 The trees were planted by volunteers. (Change into active) || Volunteers planted the trees.
 The match was cancelled because of the rain. (Ask a question with: Why) || Why was the match cancelled?
-Fresh food is ______ than fast food. (healthier / healthy / the healthiest) || healthier
-This is ______ problem in the test. (the most difficult / more difficult / difficult) || the most difficult
-Solar energy is ______ than oil. (cleaner / clean / the cleanest) || cleaner
+Fresh food is ______ than fast food. (healthier / healthy / the healthiest / as healthy) || healthier
+This is ______ problem in the test. (the most difficult / more difficult / difficult / most difficult) || the most difficult
+Solar energy is ______ than oil. (cleaner / clean / the cleanest / as clean) || cleaner
 Correct the mistake: She is the most smart girl in the class. || She is the smartest girl in the class.
-I ______ in this school since 2022. (have studied / studied / study) || have studied
+I ______ in this school since 2022. (have studied / studied / study / am studying) || have studied
 She (write) three stories so far. (Correct the verb) || She has written three stories so far.
-They ______ for the bus for an hour. (have been waiting / are waiting / waited) || have been waiting
+They ______ for the bus for an hour. (have been waiting / are waiting / has been waiting / waiting) || have been waiting
 My eyes hurt because I (read) all day. (Correct the verb) || My eyes hurt because I have been reading all day.
-How long ______ you been learning English? (have / has / are) || have
+How long ______ you been learning English? (have / has / are / did) || have
 We have already booked the tickets. (Make negative) || We haven't booked the tickets yet.
 He has lived here for five years. (Ask a question with: How long) || How long has he lived here?
-There are too ______ cars in the city. (many / much / little) || many
-We have only a ______ time left. Hurry up! (little / few / many) || little
-How ______ sugar do you want in your tea? (much / many / few) || much
-I have a ______ friends who live abroad. (few / little / much) || few
-There is ______ of food in the fridge. (plenty / many / few) || plenty
+There are too ______ cars in the city. (many / much / little / any) || many
+We have only a ______ time left. Hurry up! (little / few / many / much) || little
+How ______ sugar do you want in your tea? (much / many / few / any) || much
+I have a ______ friends who live abroad. (few / little / much / many) || few
+There is ______ of food in the fridge. (plenty / many / few / much) || plenty
 Correct the mistake: How many money do you need? || How much money do you need?
 Reorder: been – It – raining – has – morning – since || It has been raining since morning.
-Read: "Never share personal information online. Use strong passwords and tell your parents if a stranger writes to you." The purpose of the writer is to: (advise / entertain / complain) || advise
+Read: "Never share personal information online. Use strong passwords and tell your parents if a stranger writes to you." The purpose of the writer is to: (advise / entertain / complain / apologise) || advise
 Read: "AI helps doctors find diseases early, but it can't replace them. Patients still need a human touch." What does "them" refer to? || doctors
 Write a report of two paragraphs (not less than 12 sentences) about online safety. || Check yourself: two paragraphs, a topic sentence in each, use of if-sentences and linking words, correct spelling and punctuation.
 Write an essay of two paragraphs (not less than 12 sentences) about the advantages and disadvantages of artificial intelligence. || Check yourself: one paragraph for each side, examples, linking words (however, moreover), correct spelling and punctuation.
@@ -562,7 +562,7 @@ Write an essay of two paragraphs (not less than 12 sentences) about the advantag
 أوجد √0.36 || 0.6
 أوجد ∛64 و ∛−27 || 4 ، −3
 بين أي عددين صحيحين متتاليين يقع √30؟ || بين 5 و6
-ما نوع العدد √3؟ ولماذا؟ (نسبي – غير نسبي) || غير نسبي، لأن 3 ليس مربعًا كاملًا.
+أي الأعداد التالية غير نسبي؟ ولماذا؟ (√3 – √9 – 0.5 – 2/3) || √3، لأن 3 ليس مربعًا كاملًا.
 أوجد الناتج: √81 − ∛8 || 9 − 2 = 7
 مثلث قائم الزاوية طولا ضلعي القائمة 9 سم و12 سم. أوجد طول الوتر. || √(81 + 144) = √225 = 15 سم
 مثلث قائم الزاوية طول وتره 17 سم وطول أحد ضلعي القائمة 8 سم. أوجد طول الضلع الآخر. || √(289 − 64) = √225 = 15 سم
@@ -581,7 +581,7 @@ Write an essay of two paragraphs (not less than 12 sentences) about the advantag
 ثمن 5 أقلام 3 دنانير. ما ثمن 15 قلمًا من النوع نفسه؟ || 15 × 3 ÷ 5 = 9 دنانير
 سيارة تقطع 240 كم في 3 ساعات. كم تقطع في 5 ساعات بالسرعة نفسها؟ || 240 ÷ 3 = 80 كم في الساعة ، 80 × 5 = 400 كم
 يبني 6 عمال جدارًا في 10 أيام. في كم يوم يبنيه 12 عاملًا بالمعدل نفسه؟ || تناسب عكسي: 6 × 10 ÷ 12 = 5 أيام
-ما نوع التناسب بين سرعة السيارة والزمن اللازم لقطع مسافة ثابتة؟ (طردي – عكسي) || عكسي
+أي مما يلي تناسب عكسي؟ (السرعة والزمن لقطع مسافة ثابتة – عدد الأقلام وثمنها – المسافة وكمية البنزين – ساعات العمل والأجر) || السرعة والزمن لقطع مسافة ثابتة
 رُسم مخطط بمقياس 1 : 100. طول غرفة فيه 5 سم. ما طولها الحقيقي بالأمتار؟ || 5 × 100 = 500 سم = 5 م
 اكتب 3/5 في صورة نسبة مئوية. || 60%
 اكتب 45% في صورة كسر اعتيادي في أبسط صورة. || 45/100 = 9/20
@@ -754,14 +754,14 @@ Write an essay of two paragraphs (not less than 12 sentences) about the advantag
 شكل الوعاء يؤثر في ضغط السائل. (صح أم خطأ؟) || خطأ. الضغط متساوٍ عند العمق نفسه مهما كان شكل الوعاء.
 علّل: تبنى جدران السد أكثر سمكًا عند القاعدة. || لأن ضغط الماء يزداد بزيادة العمق.
 علّل: يشعر الغواص بضغط أكبر كلما نزل في الماء. || لأن ضغط السائل يزداد بزيادة العمق.
-أيهما أكبر ضغطًا عند العمق نفسه؟ ولماذا؟ (الماء العذب – الماء المالح) || الماء المالح، لأن كثافته أكبر.
+أيها أكبر ضغطًا عند العمق نفسه؟ ولماذا؟ (الماء العذب – الماء المالح – الزيت – الكحول) || الماء المالح، لأن كثافته أكبر.
 ما الاسم العلمي؟ القوة التي يؤثر بها السائل إلى أعلى على الجسم المغمور فيه. || قوة دفع السائل (الطفو)
 اكتب نص قاعدة أرخميدس. || إذا غُمر جسم في سائل كليًا أو جزئيًا فإنه يلقى قوة دفع إلى أعلى تساوي وزن السائل المزاح.
 اكتب نص قانون الأجسام الطافية. || وزن الجسم الطافي يساوي وزن السائل المزاح بالجزء المغمور منه.
 جسم وزنه 5 نيوتن في الهواء و3 نيوتن داخل السائل. احسب قوة الدفع. || 5 − 3 = 2 نيوتن
 جسم وزنه في الهواء 50 نيوتن وقوة دفع السائل عليه 15 نيوتن. احسب وزنه داخل السائل. || 50 − 15 = 35 نيوتن
 ما العاملان المؤثران في قوة دفع السائل؟ || حجم الجزء المغمور من الجسم، وكثافة السائل.
-وزن الجسم أكبر من قوة دفع السائل. ماذا يحدث له؟ (يطفو – يغوص) || يغوص
+وزن الجسم أكبر من قوة دفع السائل. ماذا يحدث له؟ (يطفو – يغوص – يبقى معلقًا – يرتفع) || يغوص
 متى يطفو الجسم من حيث الكثافة؟ || إذا كانت كثافته أقل من كثافة السائل.
 غاص جسم في الزيت وطفا في الماء. ماذا تستنتج عن كثافة الزيت؟ || كثافة الزيت أقل من كثافة الماء.
 ماذا يحدث للسفينة عند انتقالها من البحر إلى النهر؟ ولماذا؟ || يغوص جزء أكبر منها، لأن كثافة ماء النهر أقل.
@@ -830,7 +830,7 @@ Write an essay of two paragraphs (not less than 12 sentences) about the advantag
 ما الخاصية التي نميز بها بين الصوت الخافت والصوت المرتفع؟ || شدة الصوت
 علّل: صوت الرجل أكثر غلظة من صوت المرأة. || لأن أحباله الصوتية أطول وأكثر سمكًا فتهتز بتردد أقل.
 علّل: لا نسمع صوت الانفجارات التي تحدث في الشمس. || لأن الصوت موجة ميكانيكية لا تنتقل في الفراغ.
-في أي مادة ينتقل الصوت أسرع؟ (الهواء – الماء – الفولاذ) || الفولاذ
+في أي مادة ينتقل الصوت أسرع؟ (الهواء – الماء – الفولاذ – الخشب) || الفولاذ
 ما أقل مسافة بين مصدر الصوت والسطح العاكس لسماع الصدى في الهواء؟ || 17 مترًا
 ما الجهاز الذي يكشف الموجات الصوتية المنعكسة تحت الماء؟ || السونار
 رتّب من الأطول إلى الأقصر طولًا موجيًا: أشعة جاما، موجات الراديو، الضوء المرئي، الأشعة السينية. || موجات الراديو، الضوء المرئي، الأشعة السينية، أشعة جاما.
@@ -1181,7 +1181,7 @@ Write an essay of two paragraphs (not less than 12 sentences) about the advantag
 اذكر شروط التوبة. || ترك الذنب، والندم عليه، والعزم على عدم العودة، ورد الحقوق إلى أصحابها.
 عرّف الشخصية الإسلامية. || صفات مستمدة من الإسلام تميز المسلم في فكره وسلوكه.
 اذكر ثلاثة من أسس بناء الشخصية الإسلامية. || مثال: الإيمان، والعبادة، والأخلاق (وأيضًا الصحة والعلم والعمل).
-من الصحابي الذي أصيب بأكثر من ثمانين ضربة وطعنة في معركة اليمامة؟ (البراء بن مالك – أبو هريرة – علي بن أبي طالب) || البراء بن مالك رضي الله عنه
+من الصحابي الذي أصيب بأكثر من ثمانين ضربة وطعنة في معركة اليمامة؟ (البراء بن مالك – أبو هريرة – علي بن أبي طالب – مصعب بن عمير) || البراء بن مالك رضي الله عنه
 بمَ اشتهرت حفصة بنت سيرين؟ || بالخلق والحياء
 عرّف العبادة. || اسم جامع لكل ما يحبه الله ويرضاه من الأقوال والأعمال الظاهرة والباطنة.
 ما شرطا قبول العبادة؟ || الإخلاص لله تعالى، وموافقة سنة النبي ﷺ.
