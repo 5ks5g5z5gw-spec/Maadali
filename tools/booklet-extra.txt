@@ -206,7 +206,7 @@
 اكتب بخط الرقعة: وما نيل المطالب بالتمني. || صحّح لنفسك من نماذج الخط في الكتاب: الحروف على السطر، والمسافات منتظمة.
 @6english
 The little cat (sleep) on the sofa at the moment. (Correct the verb) || The little cat is sleeping on the sofa at the moment.
-Sara was cooking dinner ______ her mother called. (when / while / who / which) || when
+Sara was cooking dinner ______ her mother called. (when / whose / who / which) || when
 My father ______ his e-mails in the early morning. (check / checks / checking / are checking) || checks
 If Ahmed studies hard, he (pass) his exams. (Correct the verb) || If Ahmed studies hard, he will pass his exams.
 They like ______ football in the evening. (play / playing / played / plays) || playing
@@ -247,7 +247,7 @@ They ______ football when it started to rain. (were playing / was playing / play
 While we (eat) dinner, the lights went out. (Correct the verb) || While we were eating dinner, the lights went out.
 What ______ you doing at eight o'clock last night? (were / was / are / did) || were
 Noura was reading a story when I called her. (Make negative) || Noura wasn't reading a story when I called her.
-The baby was sleeping ______ the phone rang. (when / while / who / which) || when
+The baby was sleeping ______ the phone rang. (when / whose / who / which) || when
 Correct the mistake: She don't play tennis. || She doesn't play tennis.
 Correct the mistake: They is studying now. || They are studying now.
 Reorder: is – cooking – My mother – now – lunch || My mother is cooking lunch now.
@@ -270,7 +270,7 @@ We left early. We could catch the bus on time. (Join using: so that) || We left 
 He wants to go to the mechanic ______ he can repair his car. (so that / but / or / who) || so that
 We have to bring snacks for the gathering. (Make negative) || We don't have to bring snacks for the gathering.
 The boys decorate the house with the Kuwait flag. (Change into passive) || The house is decorated with the Kuwait flag by the boys.
-Be careful! It's raining heavily outside. You should drive ______. (slowly / slow / slower / the slowest) || slowly
+Be careful! It's raining heavily outside. You should drive ______. (slowly / slowness / slower / the slowest) || slowly
 My brother usually feels ______ before the final exams. (nervous / caring / heavy / delicious) || nervous
 My family went to a ______ in the desert and spent the night there. (campsite / kitchen / library / classroom) || campsite
 You look tired. You ______ go to bed early. (should / mustn't / can't / shouldn't) || should
@@ -506,7 +506,7 @@ Write an essay of two paragraphs (not less than 12 sentences) about the advantag
 أوجد الناتج: 4 × 5 − 27 ÷ 3 + √16 || 20 − 9 + 4 = 15
 أوجد قيمة 3س + 5 عندما س = 4. || 3 × 4 + 5 = 17
 أوجد قيمة 2ص² − 1 عندما ص = 3. || 2 × 9 − 1 = 17
-اكتب تعبيرًا جبريًا: عدد مضاف إليه 7. ثلاثة أمثال عدد مطروح منه 2. || س + 7 ، 3س − 2
+اكتب تعبيرًا جبريًا: عدد مضاف إليه 7. اطرح 2 من ثلاثة أمثال عدد. || س + 7 ، 3س − 2
 أوجد الناتج: −42 + 25 || −17
 أوجد الناتج: 49 − (−36) || 49 + 36 = 85
 أوجد الناتج: −7 − 2 || −9
